@@ -1,6 +1,6 @@
 #  CentOS 7 OS prep
 ## build environment
-## depended 
+## Depended software 
 # clone the src
 ## configure
 ## making rpm

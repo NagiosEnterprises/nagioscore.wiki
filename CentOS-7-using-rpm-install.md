@@ -28,7 +28,21 @@ CentOS Linux release 7.6.1810 (Core)
 # install 
 ## check 
 # post install
- sudo htpasswd -c -b htpasswd.users nagiosadmin nagiosadmin
+## create nagiosadmin nagios account for web access
+```
+[pi@zabbixts01 nagios]$ grep nagiosadmin *.cfg
+cgi.cfg:authorized_for_system_information=nagiosadmin
+cgi.cfg:authorized_for_configuration_information=nagiosadmin
+cgi.cfg:authorized_for_system_commands=nagiosadmin
+cgi.cfg:authorized_for_all_services=nagiosadmin
+cgi.cfg:authorized_for_all_hosts=nagiosadmin
+cgi.cfg:authorized_for_all_service_commands=nagiosadmin
+cgi.cfg:authorized_for_all_host_commands=nagiosadmin
+[pi@zabbixts01 nagios]$  sudo htpasswd -c -b htpasswd.users nagiosadmin nagiosadmin
+
+```
+
+
 # Access the test server
 
 # end

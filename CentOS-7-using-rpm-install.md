@@ -26,6 +26,28 @@ CentOS Linux release 7.6.1810 (Core)
 ## build environment
 ## Depended software 
 # clone the src
+## clone upstream just for rpm building
+* clone git repot under github folder.
+```
+[pi@zabbixts01 github]$ pwd
+/home/pi/github
+[pi@zabbixts01 github]$ git clone https://github.com/NagiosEnterprises/nagioscore.git
+```
+* branches
+```
+[pi@zabbixts01 nagioscore]$ git branch -a
+* master                         <--- master is current stable version which is 4.4.4
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/avail-downtime-fixes
+  remotes/origin/experimental-disable-debugging
+  remotes/origin/maint
+  remotes/origin/master
+  remotes/origin/nagios-4.5.0   <-- this is upcoming version 4.5.0
+  remotes/origin/nv5dev
+  remotes/origin/runcmd-revert
+[pi@zabbixts01 nagioscore]$
+
+```
 ## which branch to build ?
 * build latest stable serversion
 ```

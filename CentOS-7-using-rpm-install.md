@@ -1,6 +1,10 @@
 #  CentOS 7 OS prep
-##  test Nagios server info
-*  Start
+* WHAT: This is for Centos 7.6 and upward only.
+* WHY : To simply the "if-then-else" cases.
+##  Nagios server OS info
+* Create "pi" account for building rpm.
+* Create nagios account for running Nagios server software.
+*  Network
 ```
 [pi@zabbixts01 ~]$ ip a
 <snipped>

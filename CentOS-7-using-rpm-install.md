@@ -59,6 +59,24 @@ Current Modification date=2019-07-29
 [pi@zabbixts01 nagioscore]$
 
 ```
+* build upcoming version 4.5.0
+```
+[pi@zabbixts01 nagioscore]$ ./update-version 4.5.0 2019-08-03
+[pi@zabbixts01 nagioscore]$ ./update-version
+Usage: ./update-version <version number | "newdate"> [revision date]
+
+Run this script with the name of the new version (i.e "2.0b1") to
+update version number and modification date in files.
+Use the "newdate" argument if you want to keep the current version
+number and just update the modification date.
+
+Current version=4.5.0
+Current Modification date=2019-08-03
+
+[pi@zabbixts01 nagioscore]$
+
+```
+* And run ./configure again to generated Makefiles. 
 ## Create local rpms
 
 * configure

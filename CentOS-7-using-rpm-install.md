@@ -25,6 +25,10 @@ CentOS Linux release 7.6.1810 (Core)
 * End
 ## build environment
 ## Depended software 
+* doxygen and xrdp so we can use RDP to login zabbixts01.
+```
+sudo yum install -y doxygen* xrdp
+```
 # clone the src
 ## clone upstream just for rpm building
 * clone git repot under github folder.

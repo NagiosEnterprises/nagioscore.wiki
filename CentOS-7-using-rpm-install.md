@@ -27,8 +27,61 @@ CentOS Linux release 7.6.1810 (Core)
 ## Depended software 
 # clone the src
 ## which branch to build ?
-## configure
-## making rpm
+* build latest stable serversion
+```
+[pi@zabbixts01 nagioscore]$ ./update-version
+Usage: ./update-version <version number | "newdate"> [revision date]
+<snipped>
+Current version=4.4.4
+Current Modification date=2019-07-29
+[pi@zabbixts01 nagioscore]$
+
+```
+## Create local rpms
+
+* configure
+```
+[pi@zabbixts01 nagioscore]$ pwd
+/home/pi/github/nagioscore
+[pi@zabbixts01 nagioscore]$ ./configure
+*** Configuration summary for nagios 4.4.4 2019-07-29 ***:
+
+ General Options:
+ -------------------------
+        Nagios executable:  nagios
+        Nagios user/group:  nagios,nagios
+       Command user/group:  nagios,nagios
+             Event Broker:  yes
+        Install ${prefix}:  /usr/local/nagios
+    Install ${includedir}:  /usr/local/nagios/include/nagios
+                Lock file:  /run/nagios.lock
+   Check result directory:  /usr/local/nagios/var/spool/checkresults
+           Init directory:  /lib/systemd/system
+  Apache conf.d directory:  /etc/httpd/conf.d
+             Mail program:  /usr/sbin/sendmail
+                  Host OS:  linux-gnu
+          IOBroker Method:  epoll
+
+ Web Interface Options:
+ ------------------------
+                 HTML URL:  http://localhost/nagios/
+                  CGI URL:  http://localhost/nagios/cgi-bin/
+ Traceroute (used by WAP):  /usr/bin/traceroute
+
+
+Review the options above for accuracy.  If they look okay,
+type 'make all' to compile the main program and CGIs.
+
+[pi@zabbixts01 nagioscore]$
+
+```
+* making rpm
+```
+[pi@zabbixts01 nagioscore]$ cd contrib/
+[pi@zabbixts01 contrib]$ make rpm
+
+```
+* 
 # install 
 ## check 
 # post install

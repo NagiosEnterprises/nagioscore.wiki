@@ -80,9 +80,22 @@ type 'make all' to compile the main program and CGIs.
 [pi@zabbixts01 nagioscore]$ cd contrib/
 [pi@zabbixts01 contrib]$ make rpm
 
+[pi@zabbixts01 contrib]$ pwd;ls -lrt |grep rpm
+/home/pi/github/nagioscore/contrib
+drwxrwxr-x 8 pi pi    4096 Aug  3 08:19 rpmbuild
+-rw-rw-r-- 1 pi pi 1978072 Aug  3 08:19 nagios-4.4.4-2.el7.x86_64.rpm
+-rw-rw-r-- 1 pi pi   74024 Aug  3 08:19 nagios-devel-4.4.4-2.el7.x86_64.rpm
+-rw-rw-r-- 1 pi pi   25308 Aug  3 08:19 nagios-contrib-4.4.4-2.el7.x86_64.rpm
+-rw-rw-r-- 1 pi pi  140008 Aug  3 08:19 nagios-debuginfo-4.4.4-2.el7.x86_64.rpm
+[pi@zabbixts01 contrib]$
+
 ```
 * 
 # install 
+* remove nagios-common-4.4.3 if installed.
+```
+ sudo rpm -e --nodeps   nagios-common-4.4.3-1.el7.x86_64
+```
 ## check 
 # post install
 ## create nagiosadmin nagios account for web access

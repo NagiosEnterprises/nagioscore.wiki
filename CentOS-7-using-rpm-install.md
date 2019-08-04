@@ -98,7 +98,9 @@ drwxrwxr-x 8 pi pi    4096 Aug  3 08:19 rpmbuild
 ```
 * install rpms we just created.
 ```
-[pi@zabbixts01 contrib]$ sudo rpm -ivh nagios-4.4.4-2.el7.x86_64.rpm nagios-devel-4.4.4-2.el7.x86_64.rpm nagios-contrib-4.4.4-2.el7.x86_64.rpm  nagios-debuginfo-4.4.4-2.el7.x86_64.rpm
+[pi@zabbixts01 contrib]$ sudo rpm -ivh nagios-4.4.4-2.el7.x86_64.rpm \
+nagios-devel-4.4.4-2.el7.x86_64.rpm nagios-contrib-4.4.4-2.el7.x86_64.rpm \
+ nagios-debuginfo-4.4.4-2.el7.x86_64.rpm
 ```
 ## check 
 # post install

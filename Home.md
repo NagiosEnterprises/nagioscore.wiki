@@ -1,3 +1,3 @@
 Welcome to the nagioscore wiki!
-1. [Nagios install using self-made rpm approach](https://github.com/NagiosEnterprises/nagioscore/wiki/CentOS-7-using-rpm-install)
+1. [Running self-made Nagios RPM on  Centos 7](https://docs.google.com/document/d/1KrESxh1MQQEVvf-Azya1f9pOrDqNvrFnwNZR_2DUVMU/)
 1. End

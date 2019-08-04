@@ -104,6 +104,14 @@ nagios-devel-4.4.4-2.el7.x86_64.rpm nagios-contrib-4.4.4-2.el7.x86_64.rpm \
 ```
 ## check 
 # post install
+* create nagiosadmin account in htpasswd.users file.
+```
+[pi@zabbixts01 contrib]$ sudo htpasswd -c -b htpasswd.users nagiosadmin nagiosadmin
+[pi@zabbixts01 contrib]$ tail /etc/nagios/htpasswd.users
+nagiosadmin:$apr1$3bDZcuMA$qKMwiH.3wbo.Vkowci7PE.
+[pi@zabbixts01 contrib]$
+
+```
 ## create nagiosadmin nagios account for web access
 ```
 [pi@zabbixts01 nagios]$ grep nagiosadmin *.cfg
